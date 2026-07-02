@@ -1,0 +1,6 @@
+{
+  "name": "Kim Taehwan Portfolio",
+  "description": "Modern interactive game development portfolio for student game developer Kim Taehwan, showcasing game system design, AI implementations, and playable game simulators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
