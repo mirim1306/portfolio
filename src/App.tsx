@@ -17,6 +17,7 @@ export default function App() {
     { name: '소개', href: '#about' },
     { name: '기술 성장 과정', href: '#timeline' },
     { name: '주요 프로젝트', href: '#labs-hub' },
+    { name: '프로젝트', href: '#additional-projects' },
     { name: '기술 스택', href: '#skills' },
     { name: '문제 해결 경험', href: '#problem-solving' },
     { name: '연락처', href: '#contact' },
